@@ -1,35 +1,38 @@
 # SPL 助手
 
-SPL 项目负责人驾驶舱，面向项目负责人、项目经理和软件项目管理人员，适用于 **Windows x64**。
+给项目负责人、项目经理用的项目管理桌面工具，运行在 **Windows 10 / 11（64 位）**。
 
-[下载最新版本](https://github.com/shixian64/SPL-Releases/releases/latest) · [查看完整使用说明](https://github.com/shixian64/SPL-Releases/blob/main/docs/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md) · [反馈问题](https://github.com/shixian64/SPL-Releases/issues)
+把 Redmine 上的项目和缺陷同步到本地，一个界面看清项目状况，顺手生成日报周报并发出去。数据都存在自己电脑上。
 
-## 下载与安装
+**[⬇ 下载最新版本](https://github.com/shixian64/SPL-Releases/releases/latest)** · [📖 使用说明](https://github.com/shixian64/SPL-Releases/blob/main/docs/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md) · [💬 反馈问题](https://github.com/shixian64/SPL-Releases/issues)
 
-前往 [Latest Release](https://github.com/shixian64/SPL-Releases/releases/latest)，下载：
+## 怎么安装
 
-```text
-SPL-Assistant-Setup-X.Y.Z.exe
-```
+1. 打开 [Latest Release](https://github.com/shixian64/SPL-Releases/releases/latest)
+2. 下载名字长这样的文件：`SPL-Assistant-Setup-X.Y.Z.exe`
+3. 双击安装，一路下一步
+4. 打开软件，填 Redmine 地址和 API Key，导入自己的项目
 
-Release 中的 `.blockmap` 和 `latest.yml` 是应用自动更新所需文件，普通用户无需手动下载。GitHub 自动显示的 `Source code` 压缩包也不是 SPL 助手安装包。
+页面上的 `.blockmap` 和 `latest.yml` 是软件自动更新时用的，不用手动下载。`Source code` 压缩包是 GitHub 自动生成的，也不是安装包。
 
-首次安装、Redmine/LLM/邮箱配置、项目计划、报告、备份和常见问题请阅读[完整使用说明](https://github.com/shixian64/SPL-Releases/blob/main/docs/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md)。
+第一次配置、各页面怎么用、常见问题，都在[使用说明](https://github.com/shixian64/SPL-Releases/blob/main/docs/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md)里。
+
+## 装的时候提示"未知发布者"？
+
+正常的。目前安装包还没有买 Windows 代码签名证书，所以 Windows 或 SmartScreen 会提示一下，不代表文件有问题。
+
+确认是从本仓库的正式 Release 页面下载的，就可以继续安装。从群聊、网盘、别人转发拿到的安装包，请不要直接装。
 
 ## 自动更新
 
-正式安装版会检查稳定版更新。发现新版本后，由用户在应用内确认下载，并在下载完成后确认重启安装；应用不会静默安装。
+软件会自动检查新版本，但**不会偷偷安装**：发现新版本后要你点确认才下载，下载完再点一次才重启安装。
 
-## 安全提示
+## 遇到问题
 
-当前安装包尚未配置 Windows 代码签名，Windows 可能显示“未知发布者”或 SmartScreen 提示。请只从本仓库的正式 Release 下载，并在运行前核对仓库和文件名。
+到 [Issues](https://github.com/shixian64/SPL-Releases/issues) 提，带上软件版本、Windows 版本、操作步骤和错误信息。
 
-不要在公开 Issue 中提交 API Key、Token、密码/授权码、内部地址、客户信息或未脱敏项目资料。
+⚠️ 这是公开仓库，提交前请删掉 API Key、Token、密码和授权码、内部网址、客户信息和未脱敏的项目内容。
 
-## 技术支持
+## 关于本仓库
 
-安装、更新或使用中遇到问题，可在 [Issues](https://github.com/shixian64/SPL-Releases/issues) 提交已脱敏的问题描述、版本、Windows 环境、复现步骤和错误信息。
-
-## 仓库说明
-
-本仓库仅用于托管 SPL 助手的 Windows 安装包、自动更新元数据和用户文档，不包含应用源码。
+本仓库只放 SPL 助手的 Windows 安装包、自动更新文件和用户文档，不包含软件源码。
