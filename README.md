@@ -4,7 +4,14 @@
 
 把 Redmine 上的项目和缺陷同步到本地，一个界面看清项目状况，顺手生成日报周报并发出去。数据都存在自己电脑上。
 
-**[⬇ 下载最新版本](https://github.com/shixian64/SPL-Releases/releases/latest)** · [📖 使用说明](https://github.com/shixian64/SPL-Releases/blob/main/docs/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md) · [💬 反馈问题](https://github.com/shixian64/SPL-Releases/issues)
+**[⬇ 下载最新版本](https://github.com/shixian64/SPL-Releases/releases/latest)** · [💬 反馈问题](https://github.com/shixian64/SPL-Releases/issues)
+
+## 两份文档，看哪一份
+
+| 文档 | 讲什么 | 什么时候看 |
+| --- | --- | --- |
+| [📖 使用说明](https://github.com/shixian64/SPL-Releases/blob/main/docs/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md) | 下载安装、首次配置、日常怎么用、出问题怎么办 | 刚拿到软件先看这份 |
+| [📘 功能详解](https://github.com/shixian64/SPL-Releases/blob/main/docs/%E5%8A%9F%E8%83%BD%E8%AF%A6%E8%A7%A3.md) | 每个页面每个按钮具体怎么操作，项目计划怎么一步步推进 | 用到某个功能时查对应章节 |
 
 ## 怎么安装
 
@@ -15,7 +22,7 @@
 
 页面上的 `.blockmap` 和 `latest.yml` 是软件自动更新时用的，不用手动下载。`Source code` 压缩包是 GitHub 自动生成的，也不是安装包。
 
-第一次配置、各页面怎么用、常见问题，都在[使用说明](https://github.com/shixian64/SPL-Releases/blob/main/docs/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md)里。
+第一次配置、各页面怎么用、常见问题，都在[使用说明](https://github.com/shixian64/SPL-Releases/blob/main/docs/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md)里；具体操作步骤看[功能详解](https://github.com/shixian64/SPL-Releases/blob/main/docs/%E5%8A%9F%E8%83%BD%E8%AF%A6%E8%A7%A3.md)。
 
 ## 装的时候提示"未知发布者"？
 
